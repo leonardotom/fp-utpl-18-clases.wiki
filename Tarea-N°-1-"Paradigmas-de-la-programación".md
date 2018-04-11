@@ -13,5 +13,7 @@ No es mejor uno que otro sino que cada uno tiene ventajas y desventajas. Tambié
 
 
 
+
+
 _Bibliografia:_ 
 * http://www.monografias.com/trabajos107/paradigmas-programacion/paradigmas-programacion.shtml#ixzz5COuQylw7
