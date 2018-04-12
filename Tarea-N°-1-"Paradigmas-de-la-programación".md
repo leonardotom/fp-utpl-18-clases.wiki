@@ -43,8 +43,8 @@ Prolog, proveniente del inglés Programming in Logic, es un lenguaje lógico bas
 En Prolog, las cosas son distintas: el orden de ejecución de las instrucciones no tiene nada que ver con el orden en que fueron escritas. Tampoco hay instrucciones de control propiamente dichas. Para trabajar con este lenguaje, un programador debe acostumbrarse a pensar de una manera muy diferente a la que se utiliza en los lenguajes clásicos.
 
 
-
-
+## Gráfica según su paradigma:
+ ![cuadro](https://user-images.githubusercontent.com/38107749/38649207-f27e26ea-3dba-11e8-9a95-8646d58d1560.jpg)
 
 
 
